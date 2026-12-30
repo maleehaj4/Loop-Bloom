@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loop &amp; Bloom | Crochet bouquets (demo)</title>
+<link href="https://fonts.googleapis.com/css2?family=Shrikhand&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<nav><span class="logo">Loop &amp; Bloom</span><span><a href="#build">Build</a><a href="#order">How to order</a></span></nav>
+<p>Demo website by Nexa Web Studio. Sample products and prices.</p>
+<section>
+  <h1><span style="--c:#e2497f;--r:-3deg">Flowers</span> <span style="--c:#2b3fd1;--r:2deg">that never</span> <span style="--c:#d8f35a;--t:#17204d;--r:-2deg">wilt.</span></h1>
+  <p>Crochet bouquets, made by hand and designed by you.</p>
+  <a class="btn" href="#build">Build your bouquet</a>
+</section>
+<section id="popular">
+  <h2>Popular bouquets</h2>
+  <p>Pick one to load it into the builder, then change anything you like.</p>
+  <div class="cols">
+    <div class="card"><h3>Sweet Roses</h3><p>6 flowers, ₹720</p><button class="use" data-f="000444" data-w="0">Use this design</button></div>
+    <div class="card"><h3>Lilac Sky</h3><p>5 flowers, ₹600</p><button class="use" data-f="11224" data-w="2">Use this design</button></div>
+    <div class="card"><h3>Sunny Coral</h3><p>7 flowers, ₹840</p><button class="use" data-f="3334443" data-w="3">Use this design</button></div>
+  </div>
+</section>
+<section id="build">
+  <h2>Your bouquet</h2>
+  <div class="cols">
+    <div class="card" id="stage"><div id="flowers"></div><div id="wrapper"></div><p id="note"></p></div>
+    <div>
+      <b>Tap to add a flower, ₹120 each</b><div class="chips" id="colors"></div>
+      <b>Choose a wrap</b><div class="chips" id="wraps"></div>
+      <label for="msg"><b>Gift note</b></label><input id="msg" maxlength="50" placeholder="Happy birthday, Ammi">
+      <p style="margin-top:14px">Tap a flower to remove it. Maximum 12.</p>
+      <p><b id="total" aria-live="polite"></b></p>
+      <a class="btn" id="send">Order on WhatsApp</a>
+    </div>
+  </div>
+</section>
+<section>
+  <h2>A gift for every occasion</h2>
+  <div class="cols">
+    <div class="card"><h3>Birthdays</h3><p>Choose their favourite colours and add a note.</p></div>
+    <div class="card"><h3>Weddings and Eid</h3><p>Soft shades for a keepsake they can display.</p></div>
+    <div class="card"><h3>Graduations</h3><p>A bouquet that lasts long after the ceremony.</p></div>
+  </div>
+</section>
+<section>
+  <h2>Why crochet flowers?</h2>
+  <div class="cols">
+    <div class="card"><b>They last</b><p>No water, no wilting.</p></div>
+    <div class="card"><b>They are personal</b><p>You choose the colours and wrap.</p></div>
+    <div class="card"><b>They are handmade</b><p>Each petal is looped by hand.</p></div>
+  </div>
+</section>
+<section id="order">
+  <h2>How to order</h2>
+  <div class="cols">
+    <div class="card"><b>1. Design</b><p>Pick your flowers, wrap and note.</p></div>
+    <div class="card"><b>2. Confirm</b><p>Send it on WhatsApp and agree the delivery date.</p></div>
+    <div class="card"><b>3. Receive</b><p>Your bouquet is made by hand and packed for you.</p></div>
+  </div>
+</section>
+<section>
+  <h2>Questions</h2>
+  <details><summary>How long does it take?</summary><p>In this sample shop, 5 to 7 days.</p></details>
+  <details><summary>Can I wash the flowers?</summary><p>Dust them gently. Avoid soaking.</p></details>
+  <details><summary>Can I ask for other colours?</summary><p>Yes, mention it in your WhatsApp message.</p></details>
+</section>
+<section class="end">
+  <h2>Ready to make someone smile?</h2>
+  <a class="btn" href="#build">Design your bouquet</a>
+</section>
+<footer><p>Loop &amp; Bloom is a demo by Nexa Web Studio.</p></footer>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
